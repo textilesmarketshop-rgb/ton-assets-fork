@@ -1,5 +1,6 @@
-address: EQBmbGkGpMq96uerk-4ll-fv4TV4DqHqYvkU-G4aUprU0Isq
-name: TM
-symbol: TM
-decimals: 9
-image: https://твоя-прямая-ссылка-на-логотип.png
+- name: "TM"
+  address: "EQBmbGkGpMq96uerk-4ll-fv4TV4DqHqYvkU-G4aUprU0Isq"
+  symbol: "TM"
+  decimals: 9
+  image: "https://i.postimg.cc/8z7W28Y4/TM-Logo.png
+  description: "Official loyalty token for the TM Instagram automation and reward ecosystem."
